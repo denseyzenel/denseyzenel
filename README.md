@@ -23,7 +23,7 @@
 
 I'm a **Data Analyst** based in Stirling, UK, open to **remote and hybrid roles**. I spent **3+ years at Capgemini** doing KPI reporting and data analysis for banking and retail clients in **Hong Kong, Taiwan and Japan**, and I hold an **MSc in Data Science for Business (Distinction)** from the University of Stirling.
 
-These days I work across **Databricks pipelines, Power BI, statistical models and LLM-powered tools**. My rule is simple: if a number looks suspicious, I don't ship it until it's explained.
+These days I work across **Databricks pipelines, Power BI, statistical models and any data related tools**. My rule is simple: if a number looks suspicious, I don't ship it until it's explained. I keep upskilling to expand my knowledge horizon.
 
 ### 📈 Impact at Capgemini
 
@@ -33,12 +33,6 @@ These days I work across **Databricks pipelines, Power BI, statistical models an
 | 🔎 **10,000+ daily transactions** | Analysed for banking and retail clients |
 | 🧾 **Regulatory-grade reconciliation** | Reconciled data warehouse records across systems, with root-cause analysis in Agile sprints |
 | 🧑‍🏫 **9 colleagues trained** | On data validation and delivery; presented findings to non-technical teams in 3 markets |
-
-### 🧭 How I work
-
-1. **Start from the business question.** Reports exist to answer something, so I begin there.
-2. **Check the numbers before sharing them.** Cross-system reconciliation is part of the job, not an extra.
-3. **Make the result usable.** Clear dashboards and plain-language findings for the people who act on them.
 
 ---
 
