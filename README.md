@@ -135,6 +135,7 @@ These days I work across **Databricks pipelines, Power BI, statistical models an
 ## 🎓 Education
 
 **MSc Data Science for Business** · Distinction · University of Stirling
+--- 
 **BE Electronics and Communication Engineering** · Merit · NMAM Institute of Technology
 
 ---
