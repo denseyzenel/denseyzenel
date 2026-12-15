@@ -27,8 +27,8 @@ These days I work across **Databricks pipelines, Power BI, statistical models an
 
 ### 📈 Impact at Capgemini
 
-| | |
 
+|:--|:--|
 | ⚙️ **40% less manual reporting** | Automated recurring KPI reports with SQL and Excel |
 | 🔎 **10,000+ daily transactions** | Analysed for banking and retail clients |
 | 🧾 **Regulatory-grade reconciliation** | Reconciled data warehouse records across systems, with root-cause analysis in Agile sprints |
