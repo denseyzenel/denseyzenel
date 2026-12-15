@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://denseyzenel-portfolio.vercel.app/">
-    <img src="assets/banner.svg" alt="Densey Zenel Maben, Data Analyst" width="100%">
+    <img src="banner.svg" alt="Densey Zenel Maben, Data Analyst" width="100%">
   </a>
 </p>
 
