@@ -140,8 +140,6 @@ These days I work across **Databricks pipelines, Power BI, statistical models an
 
 ## 📬 Let's talk
 
-I'm looking for **Data Analyst / BI Analyst** roles in the UK (remote or hybrid). If you have a messy dataset or a number nobody can explain, I'd like to hear about it.
-
 <p>
   <a href="mailto:denseyzenel@gmail.com"><img src="https://img.shields.io/badge/denseyzenel@gmail.com-E2A542?style=for-the-badge&logo=gmail&logoColor=0B0B0D" alt="Email me"></a>
   <a href="https://www.linkedin.com/in/denseyzenelmaben/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0B0B0D?style=for-the-badge&logo=linkedin&logoColor=E2A542" alt="LinkedIn"></a>
